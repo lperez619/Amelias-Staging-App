@@ -1,0 +1,11 @@
+{
+  "name": "pinterest-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for the Pinterest REST API v5",
+  "main": "server.mjs",
+  "scripts": {
+    "auth": "node auth.mjs"
+  }
+}
